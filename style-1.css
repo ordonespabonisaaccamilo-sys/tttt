@@ -1,0 +1,280 @@
+/* reset basico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+
+/* HEADER */
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: gray;
+    padding: 1rem 2rem;
+}
+
+.logo h1 {
+    color: goldenrod;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 22px;
+    list-style: none;
+}
+
+ul a {
+    text-decoration: none;
+    color: goldenrod;
+}
+
+
+/* HERO (.fondo) */
+
+.fondo {
+    background-image: url(https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1600);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondo h1 {
+    color: goldenrod;
+    margin-bottom: 1.5rem;
+}
+
+.fondo button {
+    background-color: goldenrod;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.fondo button h2 {
+    color: black;
+}
+
+.fondo button:hover {
+    background-color: black;
+}
+
+.fondo button:hover h2 {
+    color: goldenrod;
+}
+
+
+/* CONCIERTOS (tabla) */
+
+.conciertos {
+    background-color: black;
+    padding: 3rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.conciertos h2 {
+    color: goldenrod;
+    margin-bottom: 2rem;
+}
+
+.conciertos table {
+    border-collapse: collapse;
+    color: goldenrod;
+}
+
+.conciertos th {
+    background-color: goldenrod;
+    color: black;
+    padding: 1rem;
+}
+
+.conciertos td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid goldenrod;
+}
+
+.conciertos td a {
+    background-color: goldenrod;
+    color: black;
+    padding: 6px 14px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.conciertos td a:hover {
+    background-color: black;
+    color: goldenrod;
+}
+
+
+/* SOBRE LA BANDA (con imagen al lado del texto) */
+
+.sobre {
+    background-color: black;
+    color: goldenrod;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sobre h2 {
+    margin-bottom: 2rem;
+}
+
+/* contenedor de imagen + texto, en fila */
+.sobre-contenido {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+    width: 80%;
+}
+
+/* la imagen toma la mitad */
+.sobre-contenido img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* el texto toma la otra mitad */
+.sobre-texto {
+    width: 50%;
+}
+
+.sobre-texto p {
+    margin-bottom: 1.5rem;
+}
+
+.sobre-texto h3 {
+    margin-bottom: 1rem;
+}
+
+.sobre-texto ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* MULTIMEDIA (galeria) */
+
+.multimedia {
+    background-color: black;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.multimedia h2 {
+    color: goldenrod;
+    margin-bottom: 2rem;
+}
+
+.galeria {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.galeria img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: black;
+    color: goldenrod;
+    padding: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border-top: 1px solid goldenrod;
+}
+
+.footer-col h3 {
+    margin-bottom: 1rem;
+}
+
+.footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+/* MEDIA QUERY */
+@media (max-width: 768px) {
+
+    .logo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .fondo h1 {
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    .conciertos table {
+        font-size: 0.8rem;
+    }
+
+    .conciertos th, .conciertos td {
+        padding: 0.5rem;
+    }
+
+    /* la seccion sobre pasa a columna en celular */
+    .sobre-contenido {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .sobre-contenido img {
+        width: 100%;
+    }
+
+    .sobre-texto {
+        width: 100%;
+    }
+
+    .galeria img {
+        width: 90%;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+}
